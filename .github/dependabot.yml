@@ -5,7 +5,7 @@ updates:
     - "/samples/RNWinRTTestApp"
     - "/sdk/react"
     - "/tests/RnWinRTTests"
-  target-branch: "main"
+  # Omit target-branch so security updates inherit this default-branch entry's options.
   cooldown:
     default-days: 8
   ignore:
